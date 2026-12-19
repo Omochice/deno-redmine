@@ -1,5 +1,5 @@
 import type { ProjectRef } from "../projects/type.ts";
-import { parse } from "jsr:@valibot/valibot@1.5.0";
+import { parse } from "jsr:@valibot/valibot@1.6.0";
 import { buildUrl } from "../internal/url.ts";
 import type { News } from "./type.ts";
 import type { Context } from "../context.ts";
