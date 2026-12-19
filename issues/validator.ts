@@ -20,7 +20,7 @@ import {
   string,
   transform,
   union,
-} from "jsr:@valibot/valibot@1.5.0";
+} from "jsr:@valibot/valibot@1.6.0";
 import {
   dateLikeString,
   idName,

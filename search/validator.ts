@@ -5,7 +5,7 @@ import {
   pipe,
   string,
   transform,
-} from "jsr:@valibot/valibot@1.5.0";
+} from "jsr:@valibot/valibot@1.6.0";
 import { dateLikeString, toUndefined } from "../internal/validator.ts";
 import { objectToCamel, objectToSnake } from "npm:ts-case-convert@2.3.3";
 import type { SearchQuery, SearchResult } from "./type.ts";
