@@ -1,6 +1,6 @@
-import { HttpResponse } from "npm:msw@3.0.4";
-import { defineNetwork, InterceptorSource } from "npm:msw@3.0.4/experimental";
-import { FetchInterceptor } from "npm:@mswjs/interceptors@0.45.11/fetch/web";
+import { HttpResponse } from "npm:msw@3.0.13";
+import { defineNetwork, InterceptorSource } from "npm:msw@3.0.13/experimental";
+import { FetchInterceptor } from "npm:@mswjs/interceptors@0.45.16/fetch/web";
 import { STATUS_CODE } from "jsr:@std/http@1.1.4/status";
 
 /**
